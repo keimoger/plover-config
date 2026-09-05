@@ -70,7 +70,7 @@ STROKE_MAP = {
     "KUL": "period",
     "WUL": "comma",
     "KWUL": "semicolon",
-    "PUL": " quoteleft",
+    "PUL": "plus",
     "TPHUL": "braceleft",
     "KWRUL": "braceright",
 
