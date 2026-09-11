@@ -1,9 +1,5 @@
 {
-"SKR*RB": "{#command(shift(control(4)))}",
-"SKR-FRB": "{#command(shift(5))}",
-"SKR-RB": "{#command(shift(4))}",
 "SKAORT": "scooter",
-"SWEUPB": "{#command(Tab)}",
 "SRAOEPBG": "vegan",
 "SOUD": "sudo",
 "TKPWEPBL": "gemini",
@@ -11,6 +7,7 @@
 "TPHEUBGS": "nix",
 "TP-PL": "{^}.",
 "TP-BG": "{^}!",
+"TO*": "{to^}",
 "KW-PL": "{^}?",
 "KHR*EURP": "klipper",
 "PWHR-FRPB": "{PLOVER:SWITCH_SYSTEM:Russian Firebird}",
@@ -22,5 +19,6 @@
 "HR-FR": "{#Shift(Return)}",
 "H-BGS": "hx",
 "RA*U": "{PLOVER:SOLO_DICT:+return-from-raw.json}",
+"R-PL": "rm",
 "AOEUBG": "iiko"
 }
